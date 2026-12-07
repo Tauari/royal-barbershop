@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Royal Barber Shop · Barbearia em Rio Claro desde 2014</title>
+<meta name="description" content="Royal Barber Shop: eleita 5 vezes a melhor barbearia de Rio Claro. Corte, barba, preenchimento imediato de barba e corte kids. Av. Brasil, 271 - Vila Martins. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#0b0a09">
+<meta name="robots" content="noindex"><!-- versão de demonstração: tirar esta linha quando a Royal aprovar o site, para ele aparecer no Google -->
+<meta property="og:title" content="Royal Barber Shop · Rio Claro">
+<meta property="og:description" content="Eleita 5 vezes a melhor barbearia de Rio Claro. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0a09'/%3E%3Cpath d='M12 44 8 22l12 10 12-18 12 18 12-10-4 22z' fill='%23d4af5a'/%3E%3Crect x='12' y='46' width='40' height='6' rx='1' fill='%23d4af5a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarberShop","name":"Royal Barber Shop","foundingDate":"2014","telephone":"+55 19 98213-0376",
+"address":{"@type":"PostalAddress","streetAddress":"Av. Brasil, 271 - Vila Martins","addressLocality":"Rio Claro","addressRegion":"SP","postalCode":"13505-151","addressCountry":"BR"},
+"openingHours":"Mo-Sa 08:00-19:00","sameAs":["https://www.instagram.com/royalbarbershop_rc/"]}
+</script>
+<style>
+:root{--bg:#0b0a09;--bg2:#15120e;--ink:#f3ead7;--mut:#b8ab92;--gold:#d4af5a;--gold2:#f3dc98;--gold3:#8c6a24;--line:rgba(212,175,90,.28)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.12}
+h2{font-size:clamp(30px,7.4vw,50px)}
+h2 em,.lead em{font-style:italic;font-weight:500;color:var(--gold2)}
+.gold{background:linear-gradient(180deg,var(--gold2),var(--gold) 52%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font:700 12px/1.4 Manrope,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.mut{color:var(--mut)}
+.sec{padding:84px 0}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:1px solid var(--gold);border-radius:2px;font:700 14px/1 Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:filter .2s,background .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.solid{background:linear-gradient(180deg,var(--gold2),var(--gold) 60%,#b48d3c);color:#1a1307;border-color:transparent}
+.btn.ghost{color:var(--gold2)}
+@media (hover:hover){.btn.solid:hover{filter:brightness(1.08)}.btn.ghost:hover{background:rgba(212,175,90,.1)}}
+.ctas{display:flex;flex-direction:column;gap:12px}
+
+/* cabeçalho */
+.top{position:fixed;inset:0 0 auto;z-index:50;background:rgba(11,10,9,.8);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 19px/1 "Playfair Display",serif;letter-spacing:.2em}
+.brand svg{width:32px;height:25px}
+.top nav{display:none}
+.top .btn{min-height:42px;padding:0 16px;font-size:12px}
+
+/* abertura */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;padding:100px 24px 60px;overflow:hidden;
+  background:radial-gradient(ellipse 70% 55% at 50% 38%,rgba(212,175,90,.17),transparent 70%),repeating-linear-gradient(135deg,rgba(255,255,255,.02) 0 1px,transparent 1px 9px),var(--bg)}
+.hero::before,.hero::after{content:"";position:absolute;z-index:1;pointer-events:none;border:1px solid var(--line)}
+.hero-in{width:100%}
+.hero-tx{position:relative;z-index:2}
+/* vídeo do reel: no celular fica atrás do nome, escurecido; no computador vai para a direita numa moldura */
+.hero-vid{position:absolute;inset:0;z-index:0;margin:0}
+.hero-vid video{width:100%;height:100%;object-fit:cover}
+.hero-vid::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 90% 60% at 50% 45%,rgba(11,10,9,.72),rgba(11,10,9,.5) 70%),linear-gradient(180deg,rgba(11,10,9,.6),transparent 30%,transparent 70%,rgba(11,10,9,.95))}
+.hero::before{inset:76px 12px 12px}
+.hero::after{inset:82px 18px 18px;border-color:rgba(212,175,90,.12)}
+.hero .crown{width:78px;height:61px;margin:0 auto 6px;filter:drop-shadow(0 6px 22px rgba(212,175,90,.4))}
+.hero h1{font-weight:900;font-size:clamp(62px,20vw,190px);line-height:.95;letter-spacing:.06em;margin-right:-.06em}
+.ws{display:flex;align-items:center;justify-content:center;gap:14px;font:700 13px/1 Manrope,sans-serif;letter-spacing:.42em;margin-right:-.42em;text-transform:uppercase;color:var(--gold2);margin-top:10px}
+.ws::before,.ws::after{content:"";width:34px;height:1px;background:var(--gold)}
+.lead{font:500 italic clamp(21px,5.6vw,30px)/1.35 "Playfair Display",serif;max-width:21ch;margin:26px auto 0}
+.hero .ctas{margin:32px auto 0;width:min(100%,340px)}
+.proof{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:14px;color:var(--mut);text-decoration:none;padding:8px 4px}
+.proof b{color:var(--gold2)}
+.stars{color:var(--gold);letter-spacing:.12em}
+
+/* galeria */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.gallery button{position:relative;display:block;padding:0;border:1px solid var(--line);background:var(--bg2);cursor:zoom-in;overflow:hidden}
+.gallery img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .5s ease}
+.gallery button::after{content:"";position:absolute;right:8px;bottom:8px;width:30px;height:30px;border-radius:50%;background:rgba(11,10,9,.7) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3dc98' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='6'/%3E%3Cpath d='M20 20l-4.5-4.5M11 8v6M8 11h6'/%3E%3C/svg%3E") center/16px no-repeat}
+@media (hover:hover){.gallery button:hover img{transform:scale(1.05)}}
+.work .btn{margin-top:28px}
+.lb{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.93)}
+.lb img{position:absolute;inset:0;margin:auto;max-width:96vw;max-height:92vh;max-height:92svh;border:1px solid var(--line)}
+.lb .x{position:absolute;top:12px;right:12px;width:48px;height:48px;border:1px solid var(--gold);border-radius:50%;background:rgba(11,10,9,.8);color:var(--gold2);font:400 28px/1 Manrope,sans-serif;cursor:pointer}
+.amb-ph{margin:0;border:1px solid var(--gold);padding:6px;background:var(--bg)}
+.amb-ph img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+
+/* faixa de poste de barbeiro */
+.pole{height:12px;border-block:2px solid var(--gold);background:linear-gradient(45deg,#9e1b26 12.5%,#efe6d2 0 25%,#1b2f6b 0 37.5%,#efe6d2 0 50%,#9e1b26 0 62.5%,#efe6d2 0 75%,#1b2f6b 0 87.5%,#efe6d2 0) 0 0/28px 28px;animation:pole 1.4s linear infinite}
+@keyframes pole{to{background-position:28px 0}}
+
+/* 5 coroas */
+.honors{text-align:center;padding:64px 0;background:var(--bg2)}
+.honors h2{font-size:clamp(26px,6.4vw,42px);max-width:20ch;margin-inline:auto}
+.years{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:620px;margin:30px auto 0}
+.years li{display:grid;justify-items:center;gap:8px;padding:16px 2px 12px;border:1px solid var(--line);background:rgba(212,175,90,.04);font:700 15px/1 "Playfair Display",serif;color:var(--gold2)}
+.years svg{width:34px;height:27px}
+
+/* serviços */
+.hd{max-width:640px;margin-bottom:36px}
+.hd .mut{margin-top:12px}
+.cards{display:grid;gap:16px}
+.card{position:relative;display:flex;flex-direction:column;padding:28px 22px 18px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(212,175,90,.07),transparent 55%),var(--bg2)}
+.card .n{font:italic 500 15px/1 "Playfair Display",serif;color:var(--gold)}
+.card h3{font-size:25px;margin:10px 0 10px}
+.card p{color:var(--mut);font-size:15px;flex:1}
+.card .more{display:inline-flex;align-items:center;min-height:46px;margin-top:10px;font:700 13px/1 Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);text-decoration:none}
+.card.star{border-color:var(--gold)}
+.tag{position:absolute;top:-12px;right:16px;background:var(--gold);color:#1a1307;font:700 11px/1 Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px}
+
+/* história */
+.story{background:radial-gradient(ellipse at 20% 50%,rgba(212,175,90,.09),transparent 60%),var(--bg)}
+.split{display:grid;gap:32px}
+.since{display:flex;flex-direction:column;align-items:flex-start}
+.since strong{font:900 clamp(96px,30vw,200px)/.85 "Playfair Display",serif}
+.story h2{margin-bottom:18px}
+.story p+p{margin-top:14px}
+.story p{color:var(--mut)}
+blockquote{margin-top:26px;padding:4px 0 4px 20px;border-left:2px solid var(--gold);font:500 italic 20px/1.45 "Playfair Display",serif;color:var(--ink)}
+
+/* ambiente */
+.vibe{background:var(--bg2)}
+.feats{list-style:none;padding:0;display:grid;gap:12px;margin:30px 0}
+.feats li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:18px;border:1px solid var(--line)}
+.feats li::before{content:"";grid-row:span 2;width:10px;height:10px;margin-top:8px;background:var(--gold);transform:rotate(45deg)}
+.feats b{font:700 19px/1.3 "Playfair Display",serif}
+.feats span{color:var(--mut);font-size:15px}
+.links{display:grid;gap:12px}
+.rating,.ig{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:20px 22px;border:1px solid var(--gold);text-decoration:none;background:rgba(212,175,90,.05)}
+.rating strong{font:900 44px/1 "Playfair Display",serif;color:var(--gold2)}
+.rating .stars{font-size:18px}
+.rating span:last-of-type,.ig span{width:100%;color:var(--mut);font-size:14px}
+.rating em,.ig em{font-style:normal;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
+.ig svg{width:30px;height:30px;color:var(--gold2)}
+.ig b{font:700 20px/1.2 "Playfair Display",serif}
+
+/* visite */
+.visit h2{margin-bottom:8px}
+.hours{width:100%;border-collapse:collapse;margin:26px 0 28px;font-size:15px}
+.hours td{padding:11px 4px;border-bottom:1px solid rgba(212,175,90,.15)}
+.hours td+td{text-align:right;color:var(--mut)}
+.hours tr.today td{color:var(--gold2);font-weight:700}
+.hours tr.today td:first-child::after{content:" · hoje";font-weight:500;color:var(--gold)}
+.map{border:1px solid var(--gold);padding:6px;background:var(--bg2)}
+.map iframe{display:block;width:100%;aspect-ratio:4/3;border:0;filter:grayscale(1) invert(.92) contrast(.9)}
+
+/* rodapé */
+footer{border-top:1px solid var(--line);padding:48px 0 96px;text-align:center}
+footer .crown{width:46px;height:36px;margin:0 auto 12px}
+footer .name{font:900 22px/1 "Playfair Display",serif;letter-spacing:.2em;margin-right:-.2em}
+footer .ws{font-size:11px;margin-top:8px;letter-spacing:.24em;margin-right:-.24em}
+footer .ws::before,footer .ws::after{width:18px}
+footer ul{list-style:none;padding:0;display:grid;gap:4px;margin:24px 0;color:var(--mut);font-size:15px}
+footer ul a{display:inline-block;padding:8px;text-decoration:none}
+footer small{color:#7d735f;font-size:12px}
+
+/* botão flutuante do WhatsApp */
+.fab{position:fixed;right:16px;bottom:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:opacity .3s,transform .3s}
+.fab svg{width:28px;height:28px}
+.fab.hide{opacity:0;transform:translateY(24px);pointer-events:none}
+
+/* aparecer ao rolar */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+
+@media (min-width:900px){
+  .top nav{display:flex;gap:30px}
+  .top nav a{font-size:13px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--mut);padding:8px 0}
+  .top nav a:hover{color:var(--gold2)}
+  .hero::before{inset:84px 28px 28px}.hero::after{inset:92px 36px 36px}
+  .ctas{flex-direction:row;flex-wrap:wrap}
+  .hero{text-align:left}
+  .hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;width:min(1080px,100%)}
+  .hero .crown{margin:0 0 6px}
+  .hero .ws{justify-content:flex-start;margin-right:0}
+  .hero .ws::before{display:none}
+  .hero .lead{margin-left:0}
+  .hero .ctas{width:auto;justify-content:flex-start}
+  .hero-vid{position:relative;inset:auto;justify-self:center;width:min(100%,340px);padding:8px;border:1px solid var(--gold);background:var(--bg2)}
+  .hero-vid::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--line);pointer-events:none}
+  .hero-vid::after{display:none}
+  .hero-vid video{height:auto;aspect-ratio:9/16;max-height:70vh}
+  .gallery{grid-template-columns:repeat(4,1fr);gap:12px}
+  .sec{padding:120px 0}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  .split{grid-template-columns:1fr 1.4fr;gap:64px;align-items:center}
+  .vibe .split{grid-template-columns:1.3fr 1fr;align-items:center}
+  .visit .split{grid-template-columns:1fr 1.2fr}
+  .feats{grid-template-columns:repeat(3,1fr);margin-bottom:0}
+  .feats li{grid-template-columns:1fr}
+  .feats li::before{grid-row:auto;margin:0 0 6px}
+  .fab{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .pole{animation:none}
+  .gallery img{transition:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3a4"/><stop offset=".55" stop-color="#d4af5a"/><stop offset="1" stop-color="#8c6a24"/></linearGradient>
+    <symbol id="coroa" viewBox="0 0 64 50">
+      <path d="M8 37 3 13l16 12L32 5l13 20 16-12-5 24z" fill="url(#ouro)"/>
+      <rect x="8" y="40" width="48" height="8" rx="1.5" fill="url(#ouro)"/>
+      <circle cx="3" cy="11" r="3" fill="url(#ouro)"/><circle cx="32" cy="4" r="3.5" fill="url(#ouro)"/><circle cx="61" cy="11" r="3" fill="url(#ouro)"/>
+      <circle cx="20" cy="44" r="1.7" fill="#0b0a09"/><circle cx="32" cy="44" r="1.7" fill="#0b0a09"/><circle cx="44" cy="44" r="1.7" fill="#0b0a09"/>
+    </symbol>
+    <symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+    <symbol id="insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Royal Barber Shop: início"><svg aria-hidden="true"><use href="#coroa"/></svg><span class="gold">ROYAL</span></a>
+    <nav aria-label="Seções">
+      <a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#historia">História</a><a href="#ambiente">Ambiente</a><a href="#visite">Visite</a>
+    </nav>
+    <a class="btn solid" data-wa="" href="https://wa.me/5519982130376">Agendar</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-in">
+    <div class="hero-tx">
+      <svg class="crown" aria-hidden="true"><use href="#coroa"/></svg>
+      <h1><span class="gold">ROYAL</span></h1>
+      <p class="ws">Barber Shop</p>
+      <p class="lead">A tradição das barbearias clássicas com a técnica <em>de&nbsp;agora</em>.</p>
+      <div class="ctas">
+        <a class="btn solid" data-wa="" href="https://wa.me/5519982130376"><svg aria-hidden="true"><use href="#zap"/></svg>Agendar pelo WhatsApp</a>
+        <a class="btn ghost" href="#servicos">Ver serviços</a>
+      </div>
+      <a class="proof" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Barbershop+Av.+Brasil+271+Rio+Claro+SP" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span><b>4,9</b> no Google · 358 avaliações</a>
+    </div>
+    <figure class="hero-vid">
+      <video src="assets/video/royal.mp4" poster="assets/img/video-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+    </figure>
+    </div>
+  </section>
+
+  <div class="pole" aria-hidden="true"></div>
+
+  <section class="honors" aria-labelledby="t-honors">
+    <div class="wrap rv">
+      <p class="eyebrow">Rio Claro · desde 2014</p>
+      <h2 id="t-honors">Eleita <span class="gold">5 vezes</span> a melhor barbearia de Rio Claro</h2>
+      <ol class="years">
+        <li><svg aria-hidden="true"><use href="#coroa"/></svg>2021</li>
+        <li><svg aria-hidden="true"><use href="#coroa"/></svg>2022</li>
+        <li><svg aria-hidden="true"><use href="#coroa"/></svg>2023</li>
+        <li><svg aria-hidden="true"><use href="#coroa"/></svg>2024</li>
+        <li><svg aria-hidden="true"><use href="#coroa"/></svg>2025</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="servicos" aria-labelledby="t-serv">
+    <div class="wrap">
+      <header class="hd rv">
+        <p class="eyebrow">Serviços</p>
+        <h2 id="t-serv">O cuidado de uma <em>barbearia clássica</em></h2>
+        <p class="mut">Valores e horários pelo WhatsApp. Toque no serviço para agendar.</p>
+      </header>
+      <div class="cards">
+        <article class="card rv">
+          <span class="n">01</span>
+          <h3>Corte de cabelo</h3>
+          <p>Do clássico ao moderno, na tesoura ou na máquina, do jeito que combina com você.</p>
+          <a class="more" data-wa="Corte de cabelo" href="https://wa.me/5519982130376">Agendar →</a>
+        </article>
+        <article class="card rv">
+          <span class="n">02</span>
+          <h3>Barba</h3>
+          <p>Desenho e acabamento de quem é referência em barba em Rio Claro.</p>
+          <a class="more" data-wa="Barba" href="https://wa.me/5519982130376">Agendar →</a>
+        </article>
+        <article class="card star rv">
+          <span class="tag">Pioneira em Rio Claro</span>
+          <span class="n">03</span>
+          <h3>Preenchimento imediato de barba</h3>
+          <p>Disfarça as falhas da barba na hora, para um visual cheio e alinhado ao sair da cadeira.</p>
+          <a class="more" data-wa="Preenchimento imediato de barba" href="https://wa.me/5519982130376">Agendar →</a>
+        </article>
+        <article class="card rv">
+          <span class="n">04</span>
+          <h3>Corte kids</h3>
+          <p>Os pequenos também têm vez, com paciência e cuidado do começo ao fim.</p>
+          <a class="more" data-wa="Corte kids" href="https://wa.me/5519982130376">Agendar →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec work" id="trabalhos" aria-labelledby="t-trab">
+    <div class="wrap">
+      <header class="hd rv">
+        <p class="eyebrow">Trabalhos</p>
+        <h2 id="t-trab">Feito na <em>cadeira da Royal</em></h2>
+        <p class="mut">Toque na foto para ver inteira.</p>
+      </header>
+      <div class="gallery rv">
+        <button type="button" data-full="assets/img/g1-full.jpg"><img src="assets/img/g1.jpg" width="600" height="750" loading="lazy" alt="Corte degradê com barba, visto de perfil"></button>
+        <button type="button" data-full="assets/img/g2-full.jpg"><img src="assets/img/g2.jpg" width="600" height="750" loading="lazy" alt="Barba cheia desenhada, em preto e branco"></button>
+        <button type="button" data-full="assets/img/g3-full.jpg"><img src="assets/img/g3.jpg" width="600" height="750" loading="lazy" alt="Corte kids com risco em forma de raio"></button>
+        <button type="button" data-full="assets/img/g4-full.jpg"><img src="assets/img/g4.jpg" width="600" height="750" loading="lazy" alt="Corte jovem com franja texturizada"></button>
+        <button type="button" data-full="assets/img/g5-full.jpg"><img src="assets/img/g5.jpg" width="600" height="750" loading="lazy" alt="Barba grisalha alinhada"></button>
+        <button type="button" data-full="assets/img/g6-full.jpg"><img src="assets/img/g6.jpg" width="600" height="750" loading="lazy" alt="Corte com cachos em menino de óculos"></button>
+        <button type="button" data-full="assets/img/g7-full.jpg"><img src="assets/img/g7.jpg" width="600" height="750" loading="lazy" alt="Corte com luzes e degradê"></button>
+        <button type="button" data-full="assets/img/g8-full.jpg"><img src="assets/img/g8.jpg" width="600" height="750" loading="lazy" alt="Primeiro corte de cabelo de um bebê"></button>
+      </div>
+      <a class="btn ghost rv" href="https://www.instagram.com/royalbarbershop_rc/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#insta"/></svg>Ver mais no Instagram</a>
+    </div>
+  </section>
+
+  <div class="pole" aria-hidden="true"></div>
+
+  <section class="sec story" id="historia" aria-labelledby="t-hist">
+    <div class="wrap split">
+      <div class="since rv"><p class="eyebrow">Desde</p><strong class="gold">2014</strong></div>
+      <div class="rv">
+        <p class="eyebrow">Nossa história</p>
+        <h2 id="t-hist">Tradição e vanguarda na <em>mesma cadeira</em></h2>
+        <p>Desde 2014, a Royal Barber Shop guarda as tradições das antigas barbearias sem abrir mão do que há de mais moderno. Com qualidade e um atendimento excepcional, virou referência em barba em Rio Claro.</p>
+        <p>As técnicas, as ferramentas e as tendências mudaram. O capricho de cada atendimento continua o mesmo.</p>
+        <blockquote>“Resgatar o charme e o estilo das barbearias clássicas, onde o cuidado com a aparência masculina era uma verdadeira arte.”</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec vibe" id="ambiente" aria-labelledby="t-amb">
+    <div class="wrap split">
+      <div class="rv">
+        <p class="eyebrow">O ambiente</p>
+        <h2 id="t-amb">Ao som de <em>blues e rock</em></h2>
+        <ul class="feats">
+          <li><b>Blues &amp; rock</b><span>Música boa do começo ao fim do atendimento.</span></li>
+          <li><b>Ambiente familiar</b><span>Tem corte kids: pode trazer os pequenos.</span></li>
+          <li><b>Espaço tranquilo</b><span>Limpo, confortável e sem correria.</span></li>
+        </ul>
+      </div>
+      <div class="links rv">
+        <figure class="amb-ph"><img src="assets/img/ambiente.jpg" width="640" height="800" loading="lazy" alt="Barbeiro fazendo a barba de um cliente no salão da Royal, com luz roxa ao fundo"></figure>
+        <a class="rating" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Barbershop+Av.+Brasil+271+Rio+Claro+SP" target="_blank" rel="noopener">
+          <strong>4,9</strong><span class="stars" aria-label="5 estrelas">★★★★★</span>
+          <span>358 avaliações no Google</span>
+          <em>Ler as avaliações →</em>
+        </a>
+        <a class="ig" href="https://www.instagram.com/royalbarbershop_rc/" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#insta"/></svg><b>@royalbarbershop_rc</b>
+          <span>Cortes, barbas e bastidores no Instagram</span>
+          <em>Seguir →</em>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="pole" aria-hidden="true"></div>
+
+  <section class="sec visit" id="visite" aria-labelledby="t-vis">
+    <div class="wrap split">
+      <div class="rv">
+        <p class="eyebrow">Visite</p>
+        <h2 id="t-vis">Av. Brasil, 271</h2>
+        <p class="mut">Vila Martins · Rio Claro/SP<br>Pertinho do Supermercado Brasil Frios</p>
+        <table class="hours" aria-label="Horário de funcionamento">
+          <tr data-d="1"><td>Segunda</td><td>08h às 19h</td></tr>
+          <tr data-d="2"><td>Terça</td><td>08h às 19h</td></tr>
+          <tr data-d="3"><td>Quarta</td><td>08h às 19h</td></tr>
+          <tr data-d="4"><td>Quinta</td><td>08h às 19h</td></tr>
+          <tr data-d="5"><td>Sexta</td><td>08h às 19h</td></tr>
+          <tr data-d="6"><td>Sábado</td><td>08h às 19h</td></tr>
+          <tr data-d="0"><td>Domingo</td><td>Fechado</td></tr>
+        </table>
+        <div class="ctas">
+          <a class="btn solid" data-wa="" href="https://wa.me/5519982130376"><svg aria-hidden="true"><use href="#zap"/></svg>(19) 98213-0376</a>
+          <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Royal+Barbershop+Av.+Brasil+271+Vila+Martins+Rio+Claro+SP" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      </div>
+      <div class="map rv">
+        <iframe title="Mapa: Royal Barber Shop, Av. Brasil, 271, Rio Claro" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Royal+Barbershop,+Av.+Brasil,+271+-+Vila+Martins,+Rio+Claro+-+SP&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg class="crown" aria-hidden="true"><use href="#coroa"/></svg>
+    <p class="name"><span class="gold">ROYAL</span></p>
+    <p class="ws">Barber Shop · desde 2014</p>
+    <ul>
+      <li><a href="https://www.instagram.com/royalbarbershop_rc/" target="_blank" rel="noopener">@royalbarbershop_rc</a></li>
+      <li><a data-wa="" href="https://wa.me/5519982130376">WhatsApp (19) 98213-0376</a></li>
+      <li>Av. Brasil, 271 · Vila Martins · Rio Claro/SP</li>
+    </ul>
+    <small>© <span id="ano">2026</span> Royal Barber Shop</small>
+  </div>
+</footer>
+
+<dialog class="lb" aria-label="Foto ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">×</button></dialog>
+
+<a class="fab hide" data-wa="" href="https://wa.me/5519982130376" aria-label="Agendar pelo WhatsApp"><svg aria-hidden="true"><use href="#zap"/></svg></a>
+
+<script>
+// links do WhatsApp com mensagem pronta (o serviço vem do data-wa)
+const WA = "https://wa.me/5519982130376?text=";
+document.querySelectorAll("[data-wa]").forEach(a => {
+  const s = a.dataset.wa;
+  a.href = WA + encodeURIComponent(s ? `Olá! Vim pelo site e quero agendar: ${s}. Qual horário disponível?` : "Olá! Vim pelo site e quero agendar um horário. Qual horário disponível?");
+  a.target = "_blank"; a.rel = "noopener";
+});
+
+// destaca o dia de hoje no horário
+document.querySelector(`.hours tr[data-d="${new Date().getDay()}"]`)?.classList.add("today");
+document.getElementById("ano").textContent = new Date().getFullYear();
+
+// botão flutuante só aparece depois da abertura
+const fab = document.querySelector(".fab");
+new IntersectionObserver(([e]) => fab.classList.toggle("hide", e.isIntersecting), { threshold: .25 }).observe(document.querySelector(".hero"));
+
+// vídeo parado para quem pediu menos movimento no aparelho
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelector(".hero-vid video").pause();
+
+// foto da galeria em tela cheia; o botão "voltar" do celular fecha
+const lb = document.querySelector(".lb"), lbImg = lb.querySelector("img");
+document.querySelectorAll(".gallery button").forEach(b => b.addEventListener("click", () => {
+  lbImg.src = b.dataset.full; lbImg.alt = b.querySelector("img").alt;
+  lb.showModal(); history.pushState({ lb: 1 }, "");
+}));
+const fechar = () => { if (lb.open) history.back(); };
+lb.addEventListener("click", e => { if (e.target !== lbImg) fechar(); });
+lb.addEventListener("cancel", e => { e.preventDefault(); fechar(); });
+addEventListener("popstate", () => { if (lb.open) lb.close(); });
+
+// seções aparecem ao rolar
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
